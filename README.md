@@ -1,5 +1,12 @@
 # Hermes Incremental Village
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-incremental-village)](LICENSE)
+[![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-incremental-village)](https://github.com/tuancookiez-hub/hermes-incremental-village)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-Agent%20plugin-informational)](https://github.com/tuancookiez-hub/hermes-incremental-village#install)
+[![Release](https://img.shields.io/github/v/release/tuancookiez-hub/hermes-incremental-village)](https://github.com/tuancookiez-hub/hermes-incremental-village/releases/latest)
+[![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-incremental-village)](https://github.com/tuancookiez-hub/hermes-incremental-village/commits/main)
+[![Tests](https://img.shields.io/github/actions/workflow/status/tuancookiez-hub/hermes-incremental-village/tests.yml?label=tests)](https://github.com/tuancookiez-hub/hermes-incremental-village/actions/workflows/tests.yml)
+
 ![A city of 4,417 people on day 173, drawn as a colour print with ink outlines: rows of houses and fields beside a lake](docs/images/city.jpg)
 
 ![Two villagers at camp on day 3: slim figures in long undyed robes, one dipped in indigo with a straw hat, one in madder red with a topknot](docs/images/villagers.jpg)
